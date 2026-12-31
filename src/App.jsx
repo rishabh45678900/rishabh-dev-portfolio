@@ -109,17 +109,17 @@ export default function App() {
           <div className="section-head reveal"><div><span className="eyebrow">04 / EXPERIENCE & EDUCATION</span><h2>Learning by<br /><span className="muted">doing.</span></h2></div><p>Early-career experience, ambassador roles and a steady commitment to learning.</p></div>
           <div className="timeline">
             <div className="timeline-row reveal"><span>JAN 2026</span><div><h3>Full Stack Developer Intern</h3><p>Enginow · Internship</p></div><span>01 MONTH</span></div>
-            <div className="timeline-row reveal"><span>APR — SEP 2026</span><div><h3>Google Student Ambassador</h3><p>Student community & campus engagement</p></div><span>AMBASSADOR</span></div>
+            <div className="timeline-row reveal"><span>APR 2026 — PRESENT</span><div><h3>Google Student Ambassador</h3><p>Student community & campus engagement</p></div><span>AMBASSADOR</span></div>
             <div className="timeline-row reveal"><span>JAN — JUN 2026</span><div><h3>GeeksforGeeks Student Ambassador</h3><p>Student community</p></div><span>AMBASSADOR</span></div>
-            <div className="timeline-row reveal"><span>2024 — PRESENT</span><div><h3>Bachelor’s in Computer Science</h3><p>University of Mumbai · In progress</p></div><span>EDUCATION</span></div>
+            <div className="timeline-row reveal"><span>IN PROGRESS</span><div><h3>Bachelor’s in Computer Science</h3><p>University of Mumbai · In progress</p></div><span>EDUCATION</span></div>
           </div>
-          <p className="experience-note">Dates and role descriptions reflect the experience details currently available. More specific responsibilities can be added when verified.</p>
+          
         </section>
 
         <section className="contact section-pad" id="contact">
           <span className="eyebrow reveal">05 / HAVE A GOOD ONE IN MIND?</span>
           <h2 className="reveal">LET’S MAKE<br /><span className="outline">IT REAL.</span></h2>
-          <div className="contact-bottom reveal"><p>Interested in internships, collaborations or building something useful? I’d be glad to connect.</p><a className="contact-cta" href="mailto:hello@rishabhverma.dev">GET IN TOUCH <Arrow diagonal /></a></div>
+          <div className="contact-bottom reveal"><p>Interested in internships, collaborations or building something useful? I’d be glad to connect.</p><a className="contact-cta" href="https://www.linkedin.com/in/rishabh-verma-3b5674397/" target="_blank" rel="noreferrer">CONNECT ON LINKEDIN <Arrow diagonal /></a></div>
         </section>
       </main>
       <footer className="footer"><a className="brand" href="#top">RV<span>®</span></a><span>DESIGNED & BUILT BY RISHABH VERMA</span><div><a href="https://github.com/rishabh45678900" target="_blank" rel="noreferrer">GITHUB <Arrow diagonal /></a><a href="https://www.linkedin.com/in/rishabh-verma-3b5674397/" target="_blank" rel="noreferrer">LINKEDIN <Arrow diagonal /></a></div><span>© 2026</span></footer>
